@@ -1,0 +1,30 @@
+state: CA
+notice_type: pay_or_quit
+scope: Ordinary residential nonpayment pay-or-quit notice guidance; local and special-housing rules are not determined.
+baseline_days: 3
+baseline_label: Ordinary notice length in the California Courts guide (excluding weekends and court holidays)
+baseline_chunk: ca_assessment_period
+chunks:
+  - chunk_id: ca_assessment_period
+    source_url: https://selfhelp.courts.ca.gov/eviction-tenant/notice-types
+    section: 3-day Notice to Pay or Quit, How to figure out your deadline
+    authority_level: court
+    retrieved_date: 2026-12-13
+    text: California Courts guidance describes a three-day nonpayment notice and excludes Saturdays, Sundays and court holidays when counting. Source inspected through indexed official-site excerpts.
+  - chunk_id: ca_assessment_contents
+    source_url: https://selfhelp.courts.ca.gov/eviction-tenant/notice-types
+    section: 3-day Notice to Pay or Quit, required notice contents
+    authority_level: court
+    retrieved_date: 2026-12-13
+    text: The court guide identifies payment contact and payment instructions as required information, and describes the demanded amount as overdue rent rather than additional charges. Source inspected through indexed official-site excerpts.
+questions:
+  - id: ca_payment_details
+    prompt: Does the notice identify who to pay and give the necessary payment instructions?
+    follow_up: Bring the whole notice and payment instructions to legal help for review.
+    concern_on: ["no"]
+    source_chunk: ca_assessment_contents
+  - id: ca_other_charges
+    prompt: Does the demanded rent amount include fees, utilities or other non-rent charges?
+    follow_up: Bring your lease, rent ledger and receipts so legal help can check the amount.
+    concern_on: ["yes"]
+    source_chunk: ca_assessment_contents

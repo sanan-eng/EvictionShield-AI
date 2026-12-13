@@ -1,0 +1,71 @@
+state: CA
+notice_type: cure_or_quit
+title: "California \u2014 ordinary pre-court notice to perform covenants or quit"
+period_days: 3
+day_count: court_days
+start_counting: day_after_service
+delivery_method: personal
+scope: Ordinary three-day residential notice offering a chance to correct a remediable
+  issue; assumes completed personal service.
+summary: California Courts describes counting three days to correct a problem, excluding
+  weekends and court holidays.
+calendar_from: 2026-01-01
+calendar_through: 2027-01-31
+closed_days:
+- 2026-01-01
+- 2026-01-19
+- 2026-02-12
+- 2026-02-16
+- 2026-03-31
+- 2026-05-25
+- 2026-06-19
+- 2026-07-03
+- 2026-09-07
+- 2026-09-25
+- 2026-11-11
+- 2026-11-26
+- 2026-11-27
+- 2026-12-25
+- 2027-01-01
+- 2027-01-18
+weekend_days:
+- 5
+- 6
+end_closed_policy: count_open_days
+calendar_scope: Published statewide scheduled court holidays; Los Angeles corroborates
+  this window only. Local court schedules and exceptional closures have not been checked
+  for every county.
+sources:
+- url: https://selfhelp.courts.ca.gov/eviction-tenant/notice-types
+  section: 3-day Notice to Perform Covenants or Quit
+  retrieved: 2026-12-13
+  access: indexed_official
+- url: https://selfhelp.courts.ca.gov/eviction-landlord/fill-out
+  section: Checking the notice deadline
+  retrieved: 2026-12-13
+  access: indexed_official
+- url: https://courts.ca.gov/about/court-holidays
+  section: 2026 and 2027 court holidays
+  retrieved: 2026-12-13
+  access: indexed_official
+- url: https://www.lacourt.ca.gov/holiday/ui/
+  section: 2026 and 2027 court holiday schedule
+  retrieved: 2026-12-13
+  access: indexed_official
+pending:
+- Confirm current CCP sections 1161 and 1162 and their effective dates.
+- Confirm completed service, whether a longer period applies, and local or special
+  housing protections.
+- Confirm full local court calendar, exceptional closures, and legal applicability.
+- Obtain qualified reviewer approval for the production rule.
+estimate_locations:
+- county: Los Angeles
+  city: Los Angeles
+estimate_required_answers:
+  ca_cure_offered: 'yes'
+  ca_cure_description: 'yes'
+examples:
+  ordinary: 2026-12-11
+  holiday: 2026-12-23
+  year_end: 2026-12-30
+  outside_calendar: 2027-01-29

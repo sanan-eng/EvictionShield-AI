@@ -1,0 +1,29 @@
+state: CA
+notice_type: cure_or_quit
+scope: Ordinary California three-day notice offering a chance to correct a remediable
+  issue.
+baseline_days: 3
+baseline_label: standard cure period (excluding weekends and court holidays)
+baseline_chunk: ca_cure_period
+chunks:
+- chunk_id: ca_cure_period
+  source_url: https://selfhelp.courts.ca.gov/eviction-tenant/notice-types
+  authority_level: court
+  section: 3-day Notice to Perform Covenants or Quit
+  retrieved_date: '2026-12-13'
+  text: The ordinary notice gives a tenant three days, excluding weekends and court
+    holidays, to correct a remediable lease violation or move out.
+questions:
+- id: ca_cure_offered
+  prompt: Does the notice explicitly allow you to correct the problem instead of moving
+    out?
+  follow_up: Check whether it is a cure notice or an unconditional notice to quit.
+  concern_on:
+  - 'no'
+  source_chunk: ca_cure_period
+- id: ca_cure_description
+  prompt: Does the notice describe the specific issue you are asked to correct?
+  follow_up: Bring the notice and lease to qualified legal assistance.
+  concern_on:
+  - 'no'
+  source_chunk: ca_cure_period

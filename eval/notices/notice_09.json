@@ -1,0 +1,14 @@
+{
+  "file": "notice_09.jpg",
+  "facts": {
+    "notice_type": "rent_demand",
+    "issue_date": "2030-01-01",
+    "service_date": "2030-01-02",
+    "delivery_method": "personal",
+    "amount_claimed": "109",
+    "tenant_name": "Fictional Tenant 9",
+    "landlord_name": "Fictional Owner 9",
+    "property_address": "909 Imaginary Street, New York, NY 10001",
+    "stated_reason": "Synthetic nonpayment"
+  }
+}

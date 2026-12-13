@@ -1,0 +1,53 @@
+state: NY
+notice_type: rent_demand
+title: New York — ordinary pre-court written rent demand
+period_days: 14
+day_count: calendar_days
+start_counting: day_after_service
+delivery_method: personal
+scope: Ordinary statutory minimum 14-day written rent demand; assumes completed personal service and no longer period required.
+summary: RPAPL section 711(2) sets a minimum 14-day written demand. GCL section 20 and published trial-level decisions support calendar-day counting excluding the service day.
+calendar_from: 2026-01-01
+calendar_through: 2027-01-31
+closed_days: [2026-01-01, 2026-01-19, 2026-02-12, 2026-02-16, 2026-05-25, 2026-06-14, 2026-06-19, 2026-07-03, 2026-07-04, 2026-09-07, 2026-10-12, 2026-11-03, 2026-11-11, 2026-11-26, 2026-12-25, 2027-01-01, 2027-01-18]
+weekend_days: [5, 6]
+end_closed_policy: refuse
+calendar_scope: Scheduled public holidays from GCL section 24 and 2026 published holiday material; July 3 is conservatively excluded as an unresolved observed holiday. Extraordinary proclamations not checked; this is not a court calendar.
+sources:
+  - {url: "https://www.nysenate.gov/legislation/laws/RPA/711", section: "Subdivision 2, version effective until June 15 2034", retrieved: 2026-12-13, access: full_official}
+  - {url: "https://www.nysenate.gov/legislation/laws/GCN/20", section: "Day computation", retrieved: 2026-12-13, access: full_official}
+  - {url: "https://www.nycourts.gov/reporter/3dseries/2025/2025_50516.htm", section: "Martens v Bolt, 2025 NY Slip Op 50516(U)", retrieved: 2026-12-13, access: full_official}
+  - {url: "https://www.nycourts.gov/Reporter/3dseries/2026/2026_50097.htm", section: "Blue Rio LLC v Mascary, 2026 NY Slip Op 50097(U)", retrieved: 2026-12-13, access: full_official}
+  - {url: "https://www.nysenate.gov/legislation/laws/GCN/24", section: "Public holidays", retrieved: 2026-12-13, access: full_official}
+  - {url: "https://www.nysenate.gov/legislation/laws/GCN/25-A", section: "Last-day extension; applicability unresolved", retrieved: 2026-12-13, access: full_official}
+  - {url: "https://www.nysenate.gov/legislation/laws/RPA/735", section: "Subdivision 1, personal delivery", retrieved: 2026-12-13, access: full_official}
+  - {url: "https://www.nycourts.gov/new-york-city-housing-court/starting-nonpayment-case", section: "Written rent demand timing", retrieved: 2026-12-13, access: indexed_official}
+  - {url: "https://alis.dot.ny.gov/attendance_leave/2026_legal_holidays.cfm", section: "2026 legal holiday schedule (employee context; corroboration only)", retrieved: 2026-12-13, access: indexed_official}
+pending:
+  - Confirm effective dates, current version on the service date, and exact delivery requirements.
+  - Confirm application of GCL section 25-a to this rent demand; no rollover is assumed.
+  - Confirm good-cause notice and other state, local, federal, or housing-program requirements.
+  - Confirm public holidays, special proclamations, local applicability, and obtain qualified reviewer approval.
+estimate_locations:
+  - {county: New York, city: New York}
+  - {county: New York, city: New York City}
+  - {county: New York, city: Manhattan}
+  - {county: Kings, city: Brooklyn}
+  - {county: Kings, city: New York City}
+  - {county: Queens, city: Queens}
+  - {county: Queens, city: New York City}
+  - {county: Bronx, city: Bronx}
+  - {county: Bronx, city: New York City}
+  - {county: Richmond, city: Staten Island}
+  - {county: Richmond, city: New York City}
+  - {county: Westchester, city: Mount Vernon}
+estimate_required_answers:
+  ny_server_owner: "no"
+  ny_good_cause_notice: "yes"
+examples:
+  ordinary: 2026-12-09
+  includes_holiday: 2026-12-15
+  year_end: 2026-12-21
+  holiday_end: 2026-12-18
+  weekend_end: 2026-12-12
+  outside_calendar: 2027-01-29

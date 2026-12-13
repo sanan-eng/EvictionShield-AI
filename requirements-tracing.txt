@@ -1,0 +1,2 @@
+# Optional; only install when aggregate external telemetry is desired.
+langfuse==2.60.2

@@ -1,0 +1,1 @@
+{"notice_type":"pay_or_quit","issue_date":"2030-01-01","service_date":"2030-01-01","delivery_method":"personal","tenant_name":"Fictional Tenant","property_address":"900 Imaginary Street, Los Angeles, CA 90012","confidence":{"notice_type":0.99,"service_date":0.99,"delivery_method":0.99}}

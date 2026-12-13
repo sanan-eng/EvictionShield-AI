@@ -1,0 +1,117 @@
+state: NY
+allowed_domains:
+  - ag.ny.gov
+  - www.nysenate.gov
+  - webfiles.nycourts.gov
+  - www.nycourts.gov
+  - www.nyc.gov
+sources:
+  - source_id: ny_ag_tenants
+    title: New York Attorney General - Residential Tenants' Rights Guide
+    url: https://ag.ny.gov/publications/residential-tenants-rights-guide
+    authority_level: government
+    audience: tenant
+    stage: general
+    topic_tags: [rent_demand, cure_or_quit, no_fault_termination, petition_summons]
+    sections:
+      - heading_pattern: '(?i)(?:^| > )(eviction|allowable reasons for eviction despite having a lease)$'
+        topic_tags: [rent_demand, cure_or_quit, no_fault_termination]
+      - heading_pattern: '(?i)(?:^| > )tenant protections during eviction$'
+        stage: court
+        topic_tags: [petition_summons]
+  - source_id: ny_ag_tenants_pdf
+    title: New York Attorney General - Residential Tenants' Rights Guide (PDF)
+    url: https://ag.ny.gov/sites/default/files/tenants_rights.pdf
+    authority_level: government
+    audience: tenant
+    stage: general
+    topic_tags: [rent_demand, cure_or_quit, no_fault_termination]
+    sections:
+      - heading_pattern: '^Page 35$'
+        required_text_pattern: '(?i)allowable\s+reasons\s+for\s+eviction'
+        topic_tags: [rent_demand, cure_or_quit, no_fault_termination]
+      - heading_pattern: '^Page 36$'
+        required_text_pattern: '(?i)rent\s+demand'
+        topic_tags: [rent_demand]
+  - source_id: ny_ag_good_cause
+    title: New York Attorney General - Good Cause Eviction Law
+    url: https://ag.ny.gov/publications/new-york-state-good-cause-eviction-law
+    authority_level: government
+    audience: tenant
+    stage: general
+    topic_tags: [rent_demand, cure_or_quit, no_fault_termination]
+    enabled: false
+    review_note: TODO_VERIFY applicability and municipality-specific scope before enabling.
+  - source_id: ny_rpapl_711
+    title: New York RPAPL section 711
+    url: https://www.nysenate.gov/legislation/laws/RPA/711
+    authority_level: statute
+    audience: general
+    stage: general
+    topic_tags: [rent_demand, cure_or_quit, no_fault_termination]
+    enabled: false
+    review_note: TODO_VERIFY multiple effective versions before indexing.
+  - source_id: ny_rpl_226_c
+    title: New York Real Property Law section 226-c
+    url: https://www.nysenate.gov/legislation/laws/RPP/226-C
+    authority_level: statute
+    audience: general
+    stage: general
+    topic_tags: [no_fault_termination]
+    enabled: false
+    review_note: TODO_VERIFY multiple effective versions and exemptions.
+  - source_id: ny_courts_nonpayment_pdf
+    title: New York Courts - Tenant Nonpayment Guide (outside NYC)
+    url: https://webfiles.nycourts.gov/public/2025-06/tenantsguide_nonpayment.pdf
+    authority_level: court
+    audience: tenant
+    stage: general
+    topic_tags: [rent_demand]
+    enabled: false
+    review_note: TODO_VERIFY older guide and outside-NYC jurisdiction restrictions.
+  - source_id: ny_courts_holdover_pdf
+    title: New York Courts - Tenant Holdover Guide
+    url: https://www.nycourts.gov/legacyPDFS/FORMS/landlordtenant/TenantsGuide-HoldoverEviction.pdf
+    authority_level: court
+    audience: tenant
+    stage: court
+    topic_tags: [petition_summons]
+    enabled: false
+    review_note: TODO_VERIFY current version and geographic restrictions; court-stage review only.
+  - source_id: ny_nyc_tenant_rights
+    title: NYC Housing Preservation and Development - Tenant Bill of Rights
+    url: https://www.nyc.gov/site/hpd/services-and-information/tenant-bill-of-rights.page
+    authority_level: government
+    audience: tenant
+    stage: general
+    city: New York City
+    topic_tags: [rent_demand, cure_or_quit, no_fault_termination]
+    sections:
+      - heading_pattern: '(?i)(?:^| > )evictions\s*&\s*illegal lockouts$'
+        topic_tags: [rent_demand, cure_or_quit, no_fault_termination]
+  - source_id: ny_nyc_answering
+    title: New York Courts - Answering a Case in NYC Housing Court
+    url: https://www.nycourts.gov/new-york-city-housing-court/answering-case-nyc-housing-court
+    authority_level: court
+    audience: tenant
+    stage: court
+    city: New York City
+    city_aliases: [New York, NYC, Manhattan, Brooklyn, Queens, Bronx, Staten Island]
+    county_allowlist: [New York, Manhattan, Kings, Brooklyn, Queens, Bronx, Richmond, Staten Island]
+    topic_tags: [petition_summons]
+    sections:
+      - heading_pattern: '(?i)(?:^| > )in general$'
+        topic_tags: [petition_summons]
+  - source_id: ny_outside_nyc_answering
+    title: New York Courts - Answering a Case Outside NYC
+    url: https://www.nycourts.gov/help/homes-evictions/answering-case-outside-nyc
+    authority_level: court
+    audience: tenant
+    stage: court
+    # The state county directory and official NY court scope exclude NYC's five counties.
+    county_allowlist: [Albany, Allegany, Broome, Cattaraugus, Cayuga, Chautauqua, Chemung, Chenango, Clinton, Columbia, Cortland, Delaware, Dutchess, Erie, Essex, Franklin, Fulton, Genesee, Greene, Hamilton, Herkimer, Jefferson, Lewis, Livingston, Madison, Monroe, Montgomery, Nassau, Niagara, Oneida, Onondaga, Ontario, Orange, Orleans, Oswego, Otsego, Putnam, Rensselaer, Rockland, St. Lawrence, Saratoga, Schenectady, Schoharie, Schuyler, Seneca, Steuben, Suffolk, Sullivan, Tioga, Tompkins, Ulster, Warren, Washington, Wayne, Westchester, Wyoming, Yates]
+    excluded_cities: [New York City, New York, NYC, Manhattan, Brooklyn, Queens, Bronx, Staten Island]
+    topic_tags: [petition_summons]
+    sections:
+      - heading_pattern: '(?i)(?:^| > )(?:answering a case outside nyc|what happens if you don.t answer or come to court)$'
+        topic_tags: [petition_summons]

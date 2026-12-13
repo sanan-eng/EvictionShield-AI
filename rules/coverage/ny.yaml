@@ -1,0 +1,145 @@
+state: NY
+county_source:
+  url: https://www.ny.gov/counties
+  section: 62 counties
+  retrieved: '2026-12-13'
+  access: indexed_official
+counties:
+- Albany
+- Allegany
+- Bronx
+- Broome
+- Cattaraugus
+- Cayuga
+- Chautauqua
+- Chemung
+- Chenango
+- Clinton
+- Columbia
+- Cortland
+- Delaware
+- Dutchess
+- Erie
+- Essex
+- Franklin
+- Fulton
+- Genesee
+- Greene
+- Hamilton
+- Herkimer
+- Jefferson
+- Kings
+- Lewis
+- Livingston
+- Madison
+- Monroe
+- Montgomery
+- Nassau
+- New York
+- Niagara
+- Oneida
+- Onondaga
+- Ontario
+- Orange
+- Orleans
+- Oswego
+- Otsego
+- Putnam
+- Queens
+- Rensselaer
+- Richmond
+- Rockland
+- Saratoga
+- Schenectady
+- Schoharie
+- Schuyler
+- Seneca
+- St. Lawrence
+- Steuben
+- Suffolk
+- Sullivan
+- Tioga
+- Tompkins
+- Ulster
+- Warren
+- Washington
+- Wayne
+- Westchester
+- Wyoming
+- Yates
+topics:
+- notice_type: rent_demand
+  capability: conditional_count
+  summary: Ordinary written rent demand has a minimum fourteen-day notice period.
+  unresolved: Completed service, applicable longer periods, federal/local protections
+    and closed final-day treatment must be checked.
+  sources:
+  - url: https://www.nysenate.gov/legislation/laws/RPA/711
+    section: RPAPL 711(2)
+    retrieved: '2026-12-13'
+    access: full_official
+- notice_type: cure_or_quit
+  capability: information_only
+  summary: Court guidance describes a ten-day cure notice in ordinary holdover cases
+    and a separate termination notice if the issue remains.
+  unresolved: Rent regulation, lease terms, notice subtype, service and local rules
+    determine applicability; no generic cure deadline.
+  sources:
+  - url: https://www.nycourts.gov/help/homes-evictions/holdover-notices
+    section: Notice to Cure
+    retrieved: '2026-12-13'
+    access: indexed_official
+- notice_type: no_fault_termination
+  capability: information_only
+  summary: New York law provides 30, 60 or 90 day notice tiers for covered nonrenewals;
+    holdover notices also depend on the tenancy.
+  unresolved: Check occupancy duration, lease term, rental-period alignment, exemptions,
+    good cause and local requirements.
+  sources:
+  - url: https://www.nysenate.gov/legislation/laws/RPP/226-C
+    section: RPL 226-c(2)
+    retrieved: '2026-12-13'
+    access: full_official
+  - url: https://www.nycourts.gov/help/homes-evictions/holdover-notices
+    section: Notice of Termination
+    retrieved: '2026-12-13'
+    access: indexed_official
+- notice_type: pay_or_quit
+  capability: clarify
+  summary: A rent-related letter must be classified before applying the statutory
+    written rent-demand rule.
+  unresolved: Confirm exact notice category and stage.
+  sources:
+  - url: https://www.nysenate.gov/legislation/laws/RPA/711
+    section: RPAPL 711(2)
+    retrieved: '2026-12-13'
+    access: full_official
+- notice_type: petition_summons
+  capability: court_escalation
+  summary: Court petitions and notices have different response procedures for nonpayment
+    and holdover cases.
+  unresolved: Check whether NYC or outside NYC court procedures apply and confirm
+    case/hearing/service details promptly.
+  sources:
+  - url: https://www.nycourts.gov/new-york-city-housing-court/answering-case-nyc-housing-court
+    section: Answering a case in NYC
+    retrieved: '2026-12-13'
+    access: indexed_official
+  - url: https://www.nycourts.gov/help/homes-evictions/answering-case-outside-nyc
+    section: Answering outside NYC
+    retrieved: '2026-12-13'
+    access: indexed_official
+- notice_type: unknown
+  capability: clarify
+  summary: Identify the document and whether proceedings have started before choosing
+    a rule.
+  unresolved: Confirm the notice category, court papers and location.
+  sources:
+  - url: https://www.nycourts.gov/help/homes-evictions/holdover-notices
+    section: Holdover notices
+    retrieved: '2026-12-13'
+    access: indexed_official
+  - url: https://www.nysenate.gov/legislation/laws/RPA/711
+    section: RPAPL 711(2)
+    retrieved: '2026-12-13'
+    access: full_official

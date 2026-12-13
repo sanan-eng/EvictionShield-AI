@@ -1,0 +1,3 @@
+# Empty by design. A release administrator must verify external reviewer
+# credentials and public-key ownership before enrolling a reviewer.
+reviewers: []

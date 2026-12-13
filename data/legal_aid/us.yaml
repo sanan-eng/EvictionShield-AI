@@ -1,0 +1,16 @@
+# Public contact sources checked 2026-12-13; not legal rule approval.
+state: US
+allowed_domains: [www.lsc.gov]
+entries:
+  - resource_id: us_lsc_locator
+    name: Legal Services Corporation — Find legal aid
+    kind: referral_directory
+    coverage: United States — local legal aid locator
+    description: Search for a civil legal aid organization near your rental property.
+    eligibility: Provider will determine eligibility and capacity; this is a locator, not a law office.
+    contact_instructions: Open the locator and enter your city or address directly on the official site.
+    url: https://www.lsc.gov/about-lsc/what-legal-aid/i-need-legal-help
+    source_urls:
+      - https://www.lsc.gov/about-lsc/what-legal-aid/i-need-legal-help
+    source_checked_on: 2026-12-13
+    status: source_checked

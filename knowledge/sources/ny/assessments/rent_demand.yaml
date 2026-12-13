@@ -1,0 +1,36 @@
+state: NY
+notice_type: rent_demand
+scope: Ordinary residential nonpayment rent-demand information; not a court petition or special-housing assessment.
+baseline_days: 14
+baseline_label: General minimum written demand described by the statute
+baseline_chunk: ny_assessment_period
+chunks:
+  - chunk_id: ny_assessment_period
+    source_url: https://www.nysenate.gov/legislation/laws/RPA/711
+    section: RPAPL § 711(2), current version displayed before June 15, 2034
+    authority_level: statute
+    retrieved_date: 2026-12-13
+    text: For the nonpayment proceeding described in this section, a written rent demand must provide at least fourteen days' notice; the statute also specifies service and accompanying-notice requirements.
+  - chunk_id: ny_assessment_service
+    source_url: https://www.nysenate.gov/legislation/laws/RPA/711
+    section: RPAPL § 711(2), cross-reference to § 735
+    authority_level: statute
+    retrieved_date: 2026-12-13
+    text: The rent-demand provision refers to the service requirements in section 735. The source alone does not establish whether the tenant's actual delivery complied.
+  - chunk_id: ny_assessment_good_cause
+    source_url: https://www.nysenate.gov/legislation/laws/RPP/231-C
+    section: Real Property Law § 231-c(1), notice of Good Cause Eviction Law applicability
+    authority_level: statute
+    retrieved_date: 2026-12-13
+    text: The statute specifies an accompanying notice about Good Cause coverage for documents including the rent demand under RPAPL section 711(2).
+questions:
+  - id: ny_server_owner
+    prompt: Was the person who actually handed you the notice the landlord or property owner?
+    follow_up: Preserve the delivery record and ask legal help to check the server and service method.
+    concern_on: ["yes"]
+    source_chunk: ny_assessment_service
+  - id: ny_good_cause_notice
+    prompt: Did you receive a separate or incorporated notice explaining whether Good Cause Eviction Law applies to your home?
+    follow_up: Bring every page and attachment to legal help; ask whether the required notice is present and complete.
+    concern_on: ["no"]
+    source_chunk: ny_assessment_good_cause

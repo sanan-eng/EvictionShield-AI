@@ -1,0 +1,11 @@
+state_name: California
+domains:
+  - selfhelp.courts.ca.gov
+  - courts.ca.gov
+  - leginfo.legislature.ca.gov
+  - oag.ca.gov
+exclude_path_patterns:
+  - '^/eviction-landlord(?:/|$)'
+  - '^/eviction-tenant/respond'
+  - '^/eviction-tenant/trial'
+  - '^/eviction-tenant/summons-complaint(?:/|$)'

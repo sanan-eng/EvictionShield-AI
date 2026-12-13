@@ -1,0 +1,14 @@
+{
+  "file": "notice_02.pdf",
+  "facts": {
+    "notice_type": "pay_or_quit",
+    "issue_date": "2030-01-01",
+    "service_date": "2030-01-02",
+    "delivery_method": "personal",
+    "amount_claimed": "102",
+    "tenant_name": "Fictional Tenant 2",
+    "landlord_name": "Fictional Owner 2",
+    "property_address": "902 Imaginary Street, Los Angeles, CA 90012",
+    "stated_reason": "Synthetic nonpayment"
+  }
+}

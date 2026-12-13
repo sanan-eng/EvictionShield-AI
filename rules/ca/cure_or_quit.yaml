@@ -1,0 +1,24 @@
+# SOURCE-RESEARCH CANDIDATE ONLY. Not independently approved.
+rule_id: ca_cure_or_quit
+state: CA
+notice_type: cure_or_quit
+period_days: 3
+day_count: court_days
+start_counting: day_after_service
+delivery_adjustments:
+  personal:
+    add_days: 0
+    day_count: calendar_days
+source_url: https://selfhelp.courts.ca.gov/eviction-tenant/notice-types
+effective_date: TODO_VERIFY
+holiday_calendar: TODO_VERIFY
+weekend_days:
+- 5
+- 6
+rollover: none
+judicial_closed: TODO_VERIFY
+judicial_open: TODO_VERIFY
+reviewed_by: null
+reviewed_on: null
+review: null
+review_fingerprint: null

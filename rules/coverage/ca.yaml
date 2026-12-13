@@ -1,0 +1,141 @@
+state: CA
+county_source:
+  url: https://ohp.parks.ca.gov/pages/1068/files/Built%20Environment%20Resources%20and%20Archeological%20Resources%20Directories%20Users%20Guide%202026.pdf
+  section: County number and names, page 23
+  retrieved: '2026-12-13'
+  access: indexed_official
+counties:
+- Alameda
+- Alpine
+- Amador
+- Butte
+- Calaveras
+- Colusa
+- Contra Costa
+- Del Norte
+- El Dorado
+- Fresno
+- Glenn
+- Humboldt
+- Imperial
+- Inyo
+- Kern
+- Kings
+- Lake
+- Lassen
+- Los Angeles
+- Madera
+- Marin
+- Mariposa
+- Mendocino
+- Merced
+- Modoc
+- Mono
+- Monterey
+- Napa
+- Nevada
+- Orange
+- Placer
+- Plumas
+- Riverside
+- Sacramento
+- San Benito
+- San Bernardino
+- San Diego
+- San Francisco
+- San Joaquin
+- San Luis Obispo
+- San Mateo
+- Santa Barbara
+- Santa Clara
+- Santa Cruz
+- Shasta
+- Sierra
+- Siskiyou
+- Solano
+- Sonoma
+- Stanislaus
+- Sutter
+- Tehama
+- Trinity
+- Tulare
+- Tuolumne
+- Ventura
+- Yolo
+- Yuba
+topics:
+- notice_type: pay_or_quit
+  capability: conditional_count
+  summary: Ordinary three-day nonpayment notice, excluding weekends and scheduled
+    judicial holidays.
+  unresolved: Personal service, local requirements, longer periods, special housing
+    and exceptional closures must be checked.
+  sources:
+  - url: https://selfhelp.courts.ca.gov/eviction-tenant/notice-types
+    section: Pay or Quit
+    retrieved: '2026-12-13'
+    access: indexed_official
+  - url: https://selfhelp.courts.ca.gov/eviction-landlord/fill-out
+    section: Notice deadline
+    retrieved: '2026-12-13'
+    access: indexed_official
+- notice_type: cure_or_quit
+  capability: conditional_count
+  summary: Ordinary three-day notice to correct a remediable lease issue, excluding
+    weekends and scheduled judicial holidays.
+  unresolved: Actual opportunity to cure, prior notices, lease terms and local protections
+    must be checked.
+  sources:
+  - url: https://selfhelp.courts.ca.gov/eviction-tenant/notice-types
+    section: Perform Covenants or Quit
+    retrieved: '2026-12-13'
+    access: indexed_official
+  - url: https://selfhelp.courts.ca.gov/eviction-landlord/fill-out
+    section: Notice deadline
+    retrieved: '2026-12-13'
+    access: indexed_official
+- notice_type: no_fault_termination
+  capability: information_only
+  summary: Ordinary month-to-month termination notices may use 30 or 60 days; other
+    termination categories can use different periods.
+  unresolved: Determine tenancy duration, lease term, just cause, relocation assistance,
+    protected housing and local exceptions.
+  sources:
+  - url: https://selfhelp.courts.ca.gov/eviction-landlord/notice-types
+    section: 30-day or 60-day notice to quit
+    retrieved: '2026-12-13'
+    access: indexed_official
+- notice_type: rent_demand
+  capability: clarify
+  summary: A demand for rent is not necessarily the statutory pay-or-quit notice.
+  unresolved: Confirm the exact document title, contents and stage before using any
+    count.
+  sources:
+  - url: https://selfhelp.courts.ca.gov/eviction-tenant/notice-types
+    section: What type of notice did you get?
+    retrieved: '2026-12-13'
+    access: indexed_official
+- notice_type: petition_summons
+  capability: court_escalation
+  summary: Court papers are a separate stage, not a landlord notice.
+  unresolved: Identify court, case type, service completion and any hearing or order;
+    contact qualified legal assistance promptly.
+  sources:
+  - url: https://selfhelp.courts.ca.gov/eviction-landlord/fill-out
+    section: Starting an eviction case
+    retrieved: '2026-12-13'
+    access: indexed_official
+  - url: https://selfhelp.courts.ca.gov/eviction-tenant/notice-types
+    section: Types of notices
+    retrieved: '2026-12-13'
+    access: indexed_official
+- notice_type: unknown
+  capability: clarify
+  summary: Identify whether the document requests payment, correction, move-out, or
+    a court response.
+  unresolved: Confirm the notice category and jurisdiction.
+  sources:
+  - url: https://selfhelp.courts.ca.gov/eviction-tenant/notice-types
+    section: Types of notices
+    retrieved: '2026-12-13'
+    access: indexed_official

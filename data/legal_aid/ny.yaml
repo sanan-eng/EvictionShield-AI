@@ -1,0 +1,162 @@
+# Public contact sources checked 2026-12-13; legal-rule approval is separate.
+state: NY
+allowed_domains:
+  - www.lawhelpny.org
+  - www.nycourts.gov
+  - www.nyc.gov
+  - housingcourtanswers.org
+  - www.lasnny.org
+  - ccf.ny.gov
+entries:
+  - resource_id: ny_lawhelp
+    name: LawHelpNY — Find legal help
+    kind: referral_directory
+    coverage: New York statewide
+    description: Search the state's legal-services directory by rental location and legal topic.
+    eligibility: The listed legal organizations decide whether they can assist you.
+    contact_instructions: Enter city, county or ZIP code on the official directory and select the housing issue.
+    url: https://www.lawhelpny.org/find-legal-help
+    source_urls:
+      - https://www.lawhelpny.org/find-legal-help
+      - https://www.lawhelpny.org/how-use-website-legal-information-and-help
+    source_checked_on: 2026-12-13
+    status: source_checked
+
+  - resource_id: ny_courts_homes
+    name: New York Courts — Homes and Evictions
+    kind: court_self_help
+    coverage: New York statewide
+    description: Official court information and separate resource paths for NYC and other New York locations.
+    eligibility: Court information is not legal representation. Check which court or program applies.
+    contact_instructions: Open the guide and choose the section for your rental property's location.
+    url: https://www.nycourts.gov/help/homes-evictions
+    source_urls:
+      - https://www.nycourts.gov/help/homes-evictions
+    source_checked_on: 2026-12-13
+    status: source_checked
+
+  - resource_id: ny_nyc_tenant_helpline
+    name: NYC Tenant Helpline — Office of Civil Justice
+    kind: tenant_hotline
+    # County names and explicitly listed common borough aliases.
+    counties: [Bronx, Kings, Brooklyn, New York, Manhattan, Queens, Richmond, Staten Island]
+    coverage: New York City — five boroughs
+    description: Ask for tenant help and referral to available legal-services programs.
+    eligibility: NYC tenant service pathways vary with case circumstances; confirm services with intake.
+    phone: '311'
+    contact_instructions: In NYC, call 311 and request the Tenant Helpline.
+    urgent: true
+    url: https://www.nyc.gov/site/hra/help/legal-services-for-tenants.page
+    source_urls:
+      - https://www.nyc.gov/site/hra/help/legal-services-for-tenants.page
+    source_checked_on: 2026-12-13
+    status: source_checked
+
+  - resource_id: ny_housing_court_answers
+    name: Housing Court Answers
+    kind: tenant_hotline
+    counties: [Bronx, Kings, Brooklyn, New York, Manhattan, Queens, Richmond, Staten Island]
+    coverage: New York City — five boroughs
+    description: Housing Court information and navigation for tenants.
+    eligibility: Information and referrals, not a guarantee of attorney representation.
+    phone: 718-557-1379
+    contact_instructions: Call the hotline; check the official website for current hours and other contacts.
+    urgent: true
+    url: https://housingcourtanswers.org/contact-us/
+    source_urls:
+      - https://housingcourtanswers.org/contact-us/
+      - https://www.nyc.gov/site/hra/help/legal-services-for-tenants.page
+    source_checked_on: 2026-12-13
+    status: source_checked
+
+  - resource_id: ny_eviction_defender
+    name: EvictionDefenderNY
+    kind: referral_directory
+    # Explicit allowlist of NY counties outside NYC; unknown counties do not match.
+    counties:
+      - Albany
+      - Allegany
+      - Broome
+      - Cattaraugus
+      - Cayuga
+      - Chautauqua
+      - Chemung
+      - Chenango
+      - Clinton
+      - Columbia
+      - Cortland
+      - Delaware
+      - Dutchess
+      - Erie
+      - Essex
+      - Franklin
+      - Fulton
+      - Genesee
+      - Greene
+      - Hamilton
+      - Herkimer
+      - Jefferson
+      - Lewis
+      - Livingston
+      - Madison
+      - Monroe
+      - Montgomery
+      - Nassau
+      - Niagara
+      - Oneida
+      - Onondaga
+      - Ontario
+      - Orange
+      - Orleans
+      - Oswego
+      - Otsego
+      - Putnam
+      - Rensselaer
+      - Rockland
+      - Saratoga
+      - Schenectady
+      - Schoharie
+      - Schuyler
+      - Seneca
+      - Steuben
+      - St. Lawrence
+      - Suffolk
+      - Sullivan
+      - Tioga
+      - Tompkins
+      - Ulster
+      - Warren
+      - Washington
+      - Wayne
+      - Westchester
+      - Wyoming
+      - Yates
+    coverage: New York outside NYC — upstate and Long Island
+    description: Online intake pathway to participating legal aid programs for eviction problems.
+    eligibility: Apply to be screened; matching and legal representation depend on eligibility and participating providers.
+    contact_instructions: Open the LawHelpNY resource and follow its EvictionDefenderNY application link. No information is submitted by EvictionShield.
+    url: https://www.lawhelpny.org/resource/evictiondefenderny-help-your-eviction-case
+    source_urls:
+      - https://www.lawhelpny.org/resource/evictiondefenderny-help-your-eviction-case
+      - https://ccf.ny.gov/wp-content/uploads/2026/01/NYS-County-Data-Book-FULL-EDITION-01_12_26-ONLINE.pdf#page=20
+      - https://www.nycourts.gov/help/homes-evictions
+    source_checked_on: 2026-12-13
+    status: source_checked
+
+  - resource_id: ny_lasnny
+    name: Legal Aid Society of Northeastern New York
+    kind: legal_aid
+    # Conservative scope listed by the Fourth Judicial District housing page.
+    counties: [Clinton, Essex, Franklin, Fulton, Hamilton, Montgomery, St. Lawrence, Saratoga, Schenectady, Warren, Washington]
+    coverage: New York Fourth Judicial District counties (initial directory scope)
+    description: Housing and civil legal aid intake; ask about help with eviction.
+    eligibility: The provider screens eligibility, case type and capacity.
+    phone: 833-628-0087
+    contact_instructions: Call intake and explain any imminent hearing or deadline; check the current intake instructions.
+    urgent: true
+    url: https://www.lasnny.org/get-help/
+    source_urls:
+      - https://www.lasnny.org/get-help/
+      - https://www.nycourts.gov/courts/4th-judicial-district/4jd-legal-and-housing-assistance
+    source_checked_on: 2026-12-13
+    status: source_checked

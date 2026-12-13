@@ -1,0 +1,14 @@
+state_name: New York
+domains:
+  - www.nysenate.gov
+  - www.nycourts.gov
+  - nycourts.gov
+  - ag.ny.gov
+  - hcr.ny.gov
+exclude_path_patterns:
+  - 'landlordguide|landlordbooklet'
+  - 'landlord-nonpayment'
+  - 'starting-nonpayment-case'
+  - 'starting-case-outside-nyc'
+  - 'evicting-tenant|holdover-notices'
+  - '/answering-case(?:-|/|$)'

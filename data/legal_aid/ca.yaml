@@ -1,0 +1,104 @@
+# Public contact sources checked 2026-12-13; legal-rule approval is separate.
+state: CA
+allowed_domains:
+  - selfhelp.courts.ca.gov
+  - www.stayhousedla.org
+  - lafla.org
+  - evictiondefense.org
+  - www.lassd.org
+entries:
+  - resource_id: ca_courts_legal_help
+    name: California Courts — Find legal help
+    kind: referral_directory
+    coverage: California statewide
+    description: Find free or reduced-cost legal help and directories for your area.
+    eligibility: Legal aid eligibility varies; use the linked official guidance to identify a provider.
+    contact_instructions: Open the guide and use its legal aid agency links.
+    url: https://selfhelp.courts.ca.gov/get-free-or-low-cost-legal-help
+    source_urls:
+      - https://selfhelp.courts.ca.gov/get-free-or-low-cost-legal-help
+    source_checked_on: 2026-12-13
+    status: source_checked
+
+  - resource_id: ca_courts_self_help
+    name: California Courts — Court self-help centers
+    kind: court_self_help
+    coverage: California statewide
+    description: Find court-based assistance with court procedures and forms.
+    eligibility: Not legal representation; eviction services vary by individual court.
+    contact_instructions: Find your local court's center and ask whether it handles eviction matters.
+    url: https://selfhelp.courts.ca.gov/court-based-self-help-services
+    source_urls:
+      - https://selfhelp.courts.ca.gov/court-based-self-help-services
+    source_checked_on: 2026-12-13
+    status: source_checked
+
+  - resource_id: ca_stay_housed_la
+    name: Stay Housed LA
+    kind: tenant_hotline
+    counties: [Los Angeles]
+    coverage: Los Angeles County
+    description: Tenant resources, legal-help navigation and a hotline for help with applying.
+    eligibility: Application for representation has income, case-stage and other requirements; lawyers are not guaranteed for all tenants. Ask about available resources.
+    phone: 888-694-0040
+    contact_instructions: Call the hotline for help with applying and check the eligibility requirements on the site.
+    urgent: true
+    url: https://www.stayhousedla.org/get-legal-help
+    source_urls:
+      - https://www.stayhousedla.org/get-legal-help
+      - https://lafla.org/get-help/housing-and-eviction/
+    source_checked_on: 2026-12-13
+    status: source_checked
+
+  - resource_id: ca_lafla
+    name: Legal Aid Foundation of Los Angeles
+    kind: legal_aid
+    counties: [Los Angeles]
+    cities: [Los Angeles, Long Beach, Santa Monica]
+    coverage: Los Angeles, Long Beach and Santa Monica (conservative initial directory scope)
+    description: Ask about eviction defense and housing legal assistance.
+    eligibility: Income, location, case type and capacity are screened by LAFLA.
+    phone: 800-399-4529
+    contact_instructions: Call intake or use the official application instructions. Check full service-area eligibility directly.
+    urgent: true
+    url: https://lafla.org/get-help/
+    source_urls:
+      - https://lafla.org/get-help/
+      - https://lafla.org/get-help/qualify/
+      - https://lafla.org/get-help/housing-and-eviction/
+    source_checked_on: 2026-12-13
+    status: source_checked
+
+  - resource_id: ca_sf_edc
+    name: Eviction Defense Collaborative
+    kind: legal_aid
+    counties: [San Francisco]
+    coverage: San Francisco
+    description: Eviction legal assistance and tenant clinics.
+    eligibility: Confirm covered services and availability with the provider.
+    phone: 415-659-9184
+    contact_instructions: Call the legal assistance line for eviction notices or court papers; use the site to check clinic details.
+    urgent: true
+    url: https://evictiondefense.org/legal-assistance-services/
+    source_urls:
+      - https://evictiondefense.org/legal-assistance-services/
+      - https://evictiondefense.org/contact-edc/
+    source_checked_on: 2026-12-13
+    status: source_checked
+
+  - resource_id: ca_san_diego_lassd
+    name: Legal Aid Society of San Diego
+    kind: legal_aid
+    counties: [San Diego]
+    coverage: San Diego County
+    description: Eviction-defense assistance and self-help clinic information.
+    eligibility: Ask intake about income or other eligibility requirements and the services available for your notice stage.
+    phone: 866-244-0101
+    contact_instructions: Use the eviction-defense intake number or check the clinic instructions on the official page.
+    urgent: true
+    url: https://www.lassd.org/resource/eviction-defense/
+    source_urls:
+      - https://www.lassd.org/resource/eviction-defense/
+      - https://www.lassd.org/how-we-can-help/
+    source_checked_on: 2026-12-13
+    status: source_checked

@@ -1,0 +1,99 @@
+state: CA
+allowed_domains:
+  - selfhelp.courts.ca.gov
+  - oag.ca.gov
+  - leginfo.legislature.ca.gov
+  - housing.lacity.gov
+sources:
+  - source_id: ca_courts_notice_types
+    title: California Courts - Types of eviction notices (tenants)
+    url: https://selfhelp.courts.ca.gov/eviction-tenant/notice-types
+    authority_level: court
+    audience: tenant
+    stage: pre_court
+    topic_tags: [pay_or_quit, cure_or_quit, no_fault_termination]
+    sections:
+      - heading_pattern: '(?i)notice to pay (?:rent )?or quit|pay rent or move out'
+        topic_tags: [pay_or_quit]
+      - heading_pattern: '(?i)notice to perform covenants or quit|notice to cure|fix a problem or move out'
+        topic_tags: [cure_or_quit]
+      - heading_pattern: '(?i)(?:30.day.*60.day|30.day|60.day).*notice to quit'
+        topic_tags: [no_fault_termination]
+  - source_id: ca_courts_received_notice
+    title: California Courts - If you get a Notice
+    url: https://selfhelp.courts.ca.gov/eviction-tenant/notice
+    authority_level: court
+    audience: tenant
+    stage: pre_court
+    topic_tags: [pay_or_quit, cure_or_quit, no_fault_termination]
+    sections:
+      - heading_pattern: '(?i)(?:^| > )(if you get a notice|.*understand the notice|figure out what your notice means|how to figure out your deadline)$'
+        topic_tags: [pay_or_quit, cure_or_quit, no_fault_termination]
+  - source_id: ca_ag_tenants
+    title: California Attorney General - Landlord-Tenant Issues
+    url: https://oag.ca.gov/tenants
+    authority_level: government
+    audience: general
+    stage: general
+    topic_tags: [pay_or_quit, cure_or_quit, no_fault_termination]
+    sections:
+      - heading_pattern: '(?i)(?:^| > )(just.cause eviction requirement|who these protections apply to)$'
+        topic_tags: [no_fault_termination, cure_or_quit, pay_or_quit]
+  - source_id: ca_civil_1946_2
+    title: California Civil Code section 1946.2
+    url: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1946.2
+    authority_level: statute
+    audience: general
+    stage: general
+    topic_tags: [no_fault_termination, cure_or_quit, pay_or_quit]
+    enabled: false
+    review_note: TODO_VERIFY current statutory version and direct access.
+  - source_id: ca_ccp_1161
+    title: California Code of Civil Procedure section 1161
+    url: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=1161.
+    authority_level: statute
+    audience: general
+    stage: general
+    topic_tags: [pay_or_quit, cure_or_quit, no_fault_termination]
+    enabled: false
+    review_note: TODO_VERIFY direct access and current version.
+  - source_id: ca_ag_eviction_pdf
+    title: California Attorney General - Evictions consumer alert
+    url: https://oag.ca.gov/system/files/media/Know-Your-Rights-Eviction-Process-English.pdf
+    authority_level: government
+    audience: tenant
+    stage: general
+    topic_tags: [pay_or_quit, cure_or_quit, no_fault_termination]
+    enabled: false
+    review_note: TODO_VERIFY version and court-stage wording before indexing older PDF.
+  - source_id: ca_courts_defenses
+    title: California Courts - Defenses to eviction
+    url: https://selfhelp.courts.ca.gov/eviction-tenant/respond-defenses
+    authority_level: court
+    audience: tenant
+    stage: court
+    topic_tags: [petition_summons]
+    enabled: false
+    review_note: Reserved for court-stage review; summons currently routes to legal aid.
+  - source_id: ca_la_renter_notice_pdf
+    title: Los Angeles Housing Department - Renter Protections Notice
+    url: https://housing.lacity.gov/wp-content/uploads/2023/06/LA-Renter-protections-Notification.pdf
+    authority_level: government
+    audience: tenant
+    stage: pre_court
+    city: Los Angeles
+    topic_tags: [pay_or_quit, cure_or_quit, no_fault_termination]
+    sections:
+      - heading_pattern: '^Page 1$'
+        required_text_pattern: '(?i)renter\s+protections\s+notice'
+        topic_tags: [pay_or_quit, cure_or_quit, no_fault_termination]
+  - source_id: ca_courts_summons
+    title: California Courts - Understanding eviction summons and complaint
+    url: https://selfhelp.courts.ca.gov/eviction-tenant/summons-complaint
+    authority_level: court
+    audience: tenant
+    stage: court
+    topic_tags: [petition_summons]
+    sections:
+      - heading_pattern: '(?i)(?:^| > )(?:summons.unlawful detainer.eviction.*|what do these papers mean\??)$'
+        topic_tags: [petition_summons]
